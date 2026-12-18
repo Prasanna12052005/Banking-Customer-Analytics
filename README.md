@@ -71,3 +71,20 @@ This project demonstrates how data analytics and customer segmentation can suppo
 ## Author
 MK Prasanna
 Aspiring Data Analyst
+
+## Power BI Dashboard Screenshots
+
+### 1. Banking Overview
+![Banking Overview](01_Banking_Overview.png)
+
+### 2. Customer Segmentation
+![Customer Segmentation](02_Customer_segmentation.png)
+
+### 3. Transaction Analysis
+![Transaction Analysis](03_Transaction_Analysis.png)
+
+### 4. Income & Financial Analysis
+![Income and Financial Analysis](04_Income%20%26%20Financial%20Analysis.png)
+
+### 5. Smart Offer Recommendations
+![Smart Offer Recommendations](05_Smart_Offer_Recommendations.png)
