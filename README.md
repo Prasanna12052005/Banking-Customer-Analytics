@@ -88,3 +88,9 @@ Aspiring Data Analyst
 
 ### 5. Smart Offer Recommendations
 ![Smart Offer Recommendations](05_Smart_Offer_Recommendations.png)
+
+## Power BI Dashboard Download
+
+[Download Power BI Dashboard (.pbix)](https://drive.google.com/file/d/1ZED_mQ9s9oayIvX8gCPMxCX1QKlOZq8j/view?usp=sharing)
+
+Open the downloaded file using Power BI Desktop.
